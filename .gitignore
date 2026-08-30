@@ -9,6 +9,8 @@ venv/
 .venv/
 env/
 .env/
+ENV/
+__pypackages__/
 
 # Environment variables
 .env
@@ -26,14 +28,17 @@ pip-wheel-metadata/
 .pytest_cache/
 .coverage
 .coverage.*
+coverage.xml
 htmlcov/
 .tox/
 .nox/
+.hypothesis/
 
 # Type checkers and linters
 .mypy_cache/
 .pyre/
 .ruff_cache/
+.cache/
 .dmypy.json
 dmypy.json
 
@@ -42,6 +47,12 @@ dmypy.json
 *.pid
 *.sqlite
 *.sqlite3
+*.db
+*.db-journal
+tmp/
+temp/
+uploads/
+media/
 
 # IDE and OS files
 .idea/
@@ -50,3 +61,8 @@ dmypy.json
 *.swo
 .DS_Store
 Thumbs.db
+
+# Local tooling
+.python-version
+Pipfile.lock
+poetry.lock
