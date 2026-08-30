@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from app.core.config import settings
 
 app = FastAPI(
     title="ServerPoint Core AI Engine",
@@ -23,6 +24,6 @@ async def health_check():
     """
     return {
         "status": "healthy",
-        "service": "servepoint-core",
-        "architecture": "modular-backend"
+        "app_name": settings.app_name,
+        "database_configured": bool(settings.DATABASE_URL)
         }
